@@ -1,0 +1,12 @@
+{
+  "hash": "9ccd169958cd66a229f9c1ff47e538d6",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"My First Quarto Post\"\ndate: 2026-01-03\n---\n\n## Hello 👋\n\nThis is my first AI/ML blog post using Quarto.\n\n::: {#9324c568 .cell execution_count=1}\n``` {.python .cell-code}\nprint(\"Hello from Quarto + Python\")\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nHello from Quarto + Python\n```\n:::\n:::\n\n\n",
+    "supporting": [
+      "2026-01-03-my-first-post_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

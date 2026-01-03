@@ -1,0 +1,12 @@
+---
+title: "My First Quarto Post"
+date: 2026-01-03
+---
+
+## Hello 👋
+
+This is my first AI/ML blog post using Quarto.
+
+```{python}
+print("Hello from Quarto + Python")
+```
